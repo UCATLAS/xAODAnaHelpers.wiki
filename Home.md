@@ -33,7 +33,7 @@ This algorithm starts a cut flow histogram which can be picked up in downstream 
    * Pileup reweighting
    * Retrieve Metadata (e.g., the number of events of the file from which a DxAOD file was made)
    * Event cleaning ( LAr, Tile, Core )
-   * Requires the leading sum pT PV to have N tracks ( number of tracks configurable, default : N=2 ) <p> </p>
+   * Requires the leading sum pT PV to have N tracks ( number of tracks configurable, default : N=2 )
 
 ## Managing Plots
 
@@ -42,7 +42,9 @@ There are three generic levels to include when building up an analysis that invo
    * <literal>JetHists, ElectronHists, MuonHists, etc...</literal>
    * <literal>JetHistsAlgo, ElectronHistsAlgo, MuonHistsAlgo, etc...</literal>
 
-In order: _HistogramManager_ should rarely be changed. This manages the histograms for you in *EventLoop* algorithms by initializing histograms and adding it to the worker. _JetHists_, etc are plotting classes to pre-define the set of plots you want to use for a given set of objects -- as well as how to plot them. Finally, <u>JetHistsAlgo</u>, etc... are *EventLoop* algorithms that you would include in your jobs and run to actually apply those plots. <p> </p> Feel free to scaffold a copy of what you need into a RC package
+In order: _HistogramManager_ should rarely be changed. This manages the histograms for you in *EventLoop* algorithms by initializing histograms and adding it to the worker. _JetHists_, etc are plotting classes to pre-define the set of plots you want to use for a given set of objects -- as well as how to plot them. Finally, <u>JetHistsAlgo</u>, etc... are *EventLoop* algorithms that you would include in your jobs and run to actually apply those plots. 
+
+Feel free to scaffold a copy of what you need into a RC package
 
 ```
 make_skeleton
@@ -62,9 +64,9 @@ In particular, the `book()` functions are overloaded for good reason - they all 
 | virtual EL::StatusCode execute() | _See !ObjectHists.h (the generic subclass)._ You provide the logic for computing the variables you wish to *Fill* in the histograms with. |
 | virtual EL::StatusCode finalize() | _See !ObjectHists.h (the generic subclass)._ You provide any closing logic that is needed for more complicated histograms, not usually needed. |
 | void record(EL::Worker* wk) | Record all histograms from *m_allHists* to the worker, usually by *wk()-&gt;addOutput(histogram)*. |
-| !TH1F* book( <p>std::string name, std::string title,<br />std::string xlabel, int xbins, double xlow, double xhigh,<br />bool sumw2 = true</p> <p>)</p> | Initialize a !TH1F histogram and record it in *m_allHists*. Inputs are the name, hist title, an x-axis label, xbins, xmin, and xmax. |
-| TH2F* book( <p>std::string name, std::string title,<br />std::string xlabel, int xbins, double xlow, double xhigh,<br />std::string ylabel, int ybins, double ylow, double yhigh,<br />bool sumw2 = true</p> <p>)</p> | Initialize a !TH2F histogram and record it in *m_allHists*. Inputs are the name, hist title, an x-axis label, xbins, xmin, xmax; y-axis label, ybins, ymin, and ymax. |
-| !TH3F* book( <p>std::string name, std::string title,<br />std::string xlabel, int xbins, double xlow, double xhigh,<br />std::string ylabel, int ybins, double ylow, double yhigh,<br />std::string zlabel, int zbins, double zlow, double zhigh,<br />bool sumw2 = true) | Initialize a !TH3F histogram and record it in *m_allHists*. Inputs are the name, hist title, an x-axis label, xbins, xmin, and xmax; y-axis label, ybins, ymin, ymax; z-axis label, zbins, zmin, and zmax. |
+| `TH1F* book( std::string name, std::string title, std::string xlabel, int xbins, double xlow, double xhigh, bool sumw2 = true)` | Initialize a !TH1F histogram and record it in `m_allHists`. Inputs are the name, hist title, an x-axis label, xbins, xmin, and xmax. |
+| `TH2F* book( std::string name, std::string title, std::string xlabel, int xbins, double xlow, double xhigh, std::string ylabel, int ybins, double ylow, double yhigh, bool sumw2 = true)` | Initialize a !TH2F histogram and record it in `m_allHists`. Inputs are the name, hist title, an x-axis label, xbins, xmin, xmax; y-axis label, ybins, ymin, and ymax. |
+| `TH3F* book( std::string name, std::string title, std::string xlabel, int xbins, double xlow, double xhigh, std::string ylabel, int ybins, double ylow, double yhigh, std::string zlabel, int zbins, double zlow, double zhigh, bool sumw2 = true)` | Initialize a TH3F histogram and record it in `m_allHists`. Inputs are the name, hist title, an x-axis label, xbins, xmin, and xmax; y-axis label, ybins, ymin, ymax; z-axis label, zbins, zmin, and zmax. |
 
 | *Variables* | *Description* |
 |-------------|---------------|
@@ -75,7 +77,7 @@ In particular, the `book()` functions are overloaded for good reason - they all 
 | std::string title | The title of the plot, such as *jetPt*, etcetera. |
 | std::string xlabel | The label of the x-axis, sets it via *hist-&gt;GetXaxis()-&gt;SetTitle(xlabel)* |
 | int xbins | The number of bins between *xlow* and *xhigh* |
-| double xlow<b><br /></b> | The minimum value of the histogram along the x-axis |
+| double xlow | The minimum value of the histogram along the x-axis |
 | double xhigh | The maximum value of the histogram along the x-axis |
 | std::string ylabel | The label of the y-axis, sets it via *hist-&gt;GetYaxis()-&gt;SetTitle(ylabel)* |
 | int ybins | The number of bins between *ylow* and *yhigh* |
@@ -85,7 +87,7 @@ In particular, the `book()` functions are overloaded for good reason - they all 
 | int zbins | The number of bins between *zlow* and *zhigh* |
 | int zlow | The minimum value of the histogram along the z-axis |
 | int zhigh | The maximum value of the histogram along the z-axis |
-| bool sumw2<b><br /></b> | *DEFAULT: true*. This will run *hist-&gt;Sumw2()* if true, else it doesn't. |
+| bool sumw2 | *DEFAULT: true*. This will run *hist-&gt;Sumw2()* if true, else it doesn't. |
 
 ### ObjectHists
 
@@ -112,7 +114,7 @@ In particular, the `book()` functions are overloaded for good reason - they all 
 
 ### JetCalibrator
 
-This creates a shallow copy of a jet collection in order to calibrate the user specified collection.The jet cleaning tool is also run with each jet being decorated with the output of the cleaning tool.The decoration is an int named "cleanJet".The following configurable parameters are available: %BR%
+This creates a shallow copy of a jet collection in order to calibrate the user specified collection.The jet cleaning tool is also run with each jet being decorated with the output of the cleaning tool.The decoration is an int named "cleanJet".The following configurable parameters are available:
    * InputContainer : Input jet container name ( i.e. AntiKt4EMTopoJets )
    * OutputContainer: Name of shallow copy container holding the calibrated jet collection decorated with the jet cleaning tool decision
    * Sort: Sort in pT order after calibration
@@ -132,7 +134,7 @@ The following parameters control the [JetCleaningTool](https://svnweb.cern.ch/tr
 
 ### JetSelector
 
-This algorithm does a basic jet selection.The following are the basic configuration variables: %BR%
+This algorithm does a basic jet selection.The following are the basic configuration variables:
    * InputContainer : Name of input container
    * DecorateSelectedObjects : Decorate passing objects with 1 and failing with 0 with int named ="passSel" ( default : True )
    * CreateSelectedContainer : Create an output container of objects passing selection using "SG::VIEW_ELEMENTS" ( default : False )
