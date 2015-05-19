@@ -120,3 +120,25 @@ done
 # Tagging and releasing on svn
 
 Only a few people should be doing this. Encourage folks to checkout tags using git. Here are my general steps:
+
+```
+git clone git@github.com:UCATLAS/xAODAnaHelpers
+cd xAODAnaHelpers
+git checkout tags/XX-YY-ZZ
+cd ../
+```
+
+then I need to force an `svn co` via
+
+```
+svn co --force svn+ssh://gstark@svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/trunk xAODAnaHelpers
+```
+
+which will put `E` by each file that already exists. Then all I need to do is copy to a new tag
+
+```
+cd xAODAnaHelpers
+svn copy . svn+ssh://gstark@svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-XX-YY-ZZ
+```
+
+and I should be good to do.
