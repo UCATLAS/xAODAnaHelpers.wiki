@@ -36,7 +36,7 @@ in:
 
 Note that the difference between accessors and decorators is that accessors are for auxdata branches in general but will not let you modify a const object, whereas Decorators permit adding information to const collections.
 
-### TString versus std::string
+## TString versus std::string
 
 I've noticed that TString slows us down a little bit, so try to use std::string where possible. Code changes and equivalencies look like
 
