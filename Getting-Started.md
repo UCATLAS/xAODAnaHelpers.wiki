@@ -15,6 +15,14 @@ So you're here. How do you start getting the code? First, let's clone the reposi
 git clone https://github.com/UCATLAS/xAODAnaHelpers
 ```
 
+or
+
+```
+git clone git@github.com:UCATLAS/xAODAnaHelpers
+```
+
+if you have ssh-keys set up (https://help.github.com/articles/generating-ssh-keys/).
+
 At this point, you have the FULL state of the code. You can run `git log` to view the recent changes (no more ChangeLog!). You can run `git tag` to view all current tags.
 
 ## Getting tag XX-YY-ZZ
