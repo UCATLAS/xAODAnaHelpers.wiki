@@ -12,11 +12,11 @@ tag | short description | releases
 [00-01-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-02?order=date) | mc15 dijet analysis |
 [00-01-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-01?order=date) | dijet analysis |
 [00-01-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-00?order=date) | |
-[00-00-04](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-04?order=date) | | Base,2.1.29; Base,2.1.30
-[00-00-03](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-03?order=date) | | Base,2.1.29; Base,2.1.30
-[00-00-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-02?order=date) | | Base,2.1.27
-[00-00-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-01?order=date) | | Base,2.0.23
-[00-00-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-00?order=date) | |
+[00-00-04](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-04?order=date) | general | Base,2.1.29; Base,2.1.30
+[00-00-03](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-03?order=date) | general | Base,2.1.29; Base,2.1.30
+[00-00-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-02?order=date) | general | Base,2.1.27
+[00-00-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-01?order=date) | general | Base,2.0.23
+[00-00-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-00?order=date) | general |
 
 # SVN Patches for buggy packages
 
