@@ -22,9 +22,7 @@
 | :red_circle: | Tau Related Helpers | If necessary | |
 | :red_circle: | MET | if necessary | |
 | :black_circle: | Overlap removal | wrapper of AssociationUtils ASG O.R. tool | Marco |
-| :black_circle: | Jet Reclustering | A helper to recluster jets using Asg_FastJet | Giordon |
 | :large_blue_circle: | Track Related Helpers | | John Alison |
-| :red_circle: | SkimmyDumping | Event Skimming and xAOD Outputs | Giordon |
 | :red_circle: | HelpTreeBase::HelpTreeBase | Use xAOD::TEvent* event | |
 | :red_circle: | HelpTreeBase::FillElectrons | Fill it in | |
 | :red_circle: | HelpTreeBase::FillFatJets | Fill it in | |
