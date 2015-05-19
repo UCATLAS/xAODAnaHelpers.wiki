@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Electrons and Photons](#electrons-and-photons)
+- [Jets](#jets)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 This page provides a list of all the tools used in the framework and where to find documentation for that particular tool (eg: their twiki page)
 
 # Electrons and Photons
