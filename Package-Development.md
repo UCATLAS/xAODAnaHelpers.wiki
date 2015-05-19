@@ -86,3 +86,6 @@ git branch -d newFeature
 
 to delete your local copy of the branch after bringing your local copy up to date.
 
+# Changing Author Info
+
+See https://help.github.com/articles/changing-author-info/ for more information.
