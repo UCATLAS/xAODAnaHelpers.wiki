@@ -260,7 +260,7 @@ Not available but should follow the same structure as JetHists and JetHistsAlgo
 
 ### ElectronCalibrator
 
-This creates a shallow copy of a electron collection in order to calibrate the user specified collection.See [[%SCRIPTURL{"view"}%auth/AtlasProtected/ElectronPhotonFourMomentumCorrection][here]] for more information.The following configurable parameters are available:
+This creates a shallow copy of a electron collection in order to calibrate the user specified collection.See [ElectronPhotonFourMomentumCorrection](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/ElectronPhotonFourMomentumCorrection) for more information. The following configurable parameters are available:
    * InputContainer : Input electron container name.
    * OutputContainer: Name of shallow copy container holding the calibrated electron collection
    * Systematics on electron calibration
@@ -275,7 +275,7 @@ This algorithm applies efficiency scale factors to each electron. Systematics va
 
 ### ElectronSelector
 
-This algorithm does a basic electron selection.For more information see [[%SCRIPTURL{"view"}%auth/AtlasProtected/ElectronPhotonSelectorTools][here for selector tool]] and [[https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/ElectronIsolationSelectionTool]here for isolation selection tool]].The following are the basic configuration variables:
+This algorithm does a basic electron selection.For more information see [ElectronPhotonSelectorTools](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/ElectronPhotonSelectorTools) and [ElectronIsolationSelectionTool](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/ElectronIsolationSelectionTool). The following are the basic configuration variables:
    * InputContainer : Name of input container
    * DecorateSelectedObjects : Decorate passing objects with 1 and failing with 0 with int named ="passSel" ( default : True )
    * CreateSelectedContainer : Create an output container of objects passing selection using "SG::VIEW_ELEMENTS" ( default : False )
