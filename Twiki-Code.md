@@ -173,7 +173,7 @@ This creates a shallow copy of a jet collection in order to calibrate the user s
    * OutputContainer: Name of shallow copy container holding the calibrated jet collection decorated with the jet cleaning tool decision
    * Sort: Sort in pT order after calibration
 
-The following parameters control the JetCalibrationTool ( see [[ApplyJetCalibration2014][here]] )
+The following parameters control the [JetCalibrationTool](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/ApplyJetCalibration2014)
    * JetAlgorithm : Jet Algorithm name ( i.e. AntiKt4TopoEM )
    * CalibSequence: Calibration Sequence ( default : "JetArea_Residual_Origin_EtaJES_GSC" with "_Insitu" added to the end for data )
    * ConfigFileData: Data calibration file ( default : "JES_Full2012dataset_Preliminary_MC14.config" )
