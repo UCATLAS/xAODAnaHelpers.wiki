@@ -18,7 +18,7 @@ There are three generic levels to include when building up an analysis that invo
    * JetHists, ElectronHists, MuonHists, etc...
    * JetHistsAlgo, ElectronHistsAlgo, MuonHistsAlgo, etc...
 
-In order: _HistogramManager_ should rarely be changed. This manages the histograms for you in *EventLoop* algorithms by initializing histograms and adding it to the worker. _JetHists_, etc are plotting classes to pre-define the set of plots you want to use for a given set of objects -- as well as how to plot them. Finally, <u>JetHistsAlgo</u>, etc... are *EventLoop* algorithms that you would include in your jobs and run to actually apply those plots.
+In order: _HistogramManager_ should rarely be changed. This manages the histograms for you in *EventLoop* algorithms by initializing histograms and adding it to the worker. _JetHists_, etc are plotting classes to pre-define the set of plots you want to use for a given set of objects -- as well as how to plot them. Finally, _JetHistsAlgo_, etc... are *EventLoop* algorithms that you would include in your jobs and run to actually apply those plots.
 
 Feel free to scaffold a copy of what you need into a RC package
 
@@ -47,7 +47,7 @@ In particular, the `book()` functions are overloaded for good reason - they all 
 | *Variables* | *Description* |
 |-------------|---------------|
 | std::string m_name | Name of the group of plots being made |
-| std::string m_detailStr | A list of options to specify what kinds of things to plot, such as _kinematic_ or _resolution_, etc. See a specific documentation such as <b>JetHists.h/cxx </b>for more information. |
+| std::string m_detailStr | A list of options to specify what kinds of things to plot, such as _kinematic_ or _resolution_, etc. See a specific documentation such as **JetHists.h/cxx** for more information. |
 | std::vector<TH1*> m_allHists | A container holding all of the generated histograms, we loop over this to record it to the EL::worker output. |
 | std::string name | Name of the group of plots being made, most people write *book(m_name, ...)* but we allow flexibility if it needs it. |
 | std::string title | The title of the plot, such as *jetPt*, etcetera. |
@@ -78,7 +78,7 @@ In particular, the `book()` functions are overloaded for good reason - they all 
 | EL::StatusCode execute(const xAOD::Object* object, float eventWeight); | Fill in the histograms for the given object |
 | *Variables* | *Description* |
 | std::string name | Name of the group of plots being made |
-| std::string detailStr | A list of options to specify what kinds of things to plot, such as _kinematic_ or _resolution_, etc. See a specific documentation such as <b>JetHists.h/cxx </b>for more information. |
+| std::string detailStr | A list of options to specify what kinds of things to plot, such as _kinematic_ or _resolution_, etc. See a specific documentation such as **JetHists.h/cxx** for more information. |
 | const xAOD::ObjectContainer* objects | A container of objects that you pass in to plot information about. In most cases, this ends up being *DataVector&lt;const xAOD::Object*&gt;* which is like a *std::vector*. |
 | const xAOD::Object* object | An object that you want to plot information about. |
 
