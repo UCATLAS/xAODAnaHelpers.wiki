@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Package Development](#package-development)
+  - [Outstanding Items](#outstanding-items)
+  - [Development Workflow](#development-workflow)
+    - [New User](#new-user)
+    - [Trusted Dev User](#trusted-dev-user)
+- [Changing Author Info](#changing-author-info)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Package Development
 
 ## Outstanding Items

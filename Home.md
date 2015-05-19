@@ -1,3 +1,45 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+- [Helpers Available](#helpers-available)
+  - [Event Selection](#event-selection)
+    - [BasicEventSelection](#basiceventselection)
+  - [Managing Plots](#managing-plots)
+    - [HistogramManager](#histogrammanager)
+    - [ObjectHists](#objecthists)
+    - [ObjectHistsAlgo](#objecthistsalgo)
+  - [Jet Related](#jet-related)
+    - [JetCalibrator](#jetcalibrator)
+      - [Example Configuration Files](#example-configuration-files)
+    - [JetSelector](#jetselector)
+      - [Example Configuration Files](#example-configuration-files-1)
+    - [JetHists and JetHistsAlgo](#jethists-and-jethistsalgo)
+      - [Example Configuration Files](#example-configuration-files-2)
+  - [Muon Related](#muon-related)
+    - [MuonCalibrator](#muoncalibrator)
+      - [Example Configuration Files](#example-configuration-files-3)
+    - [MuonEfficiencyCorrector](#muonefficiencycorrector)
+    - [MuonSelector](#muonselector)
+      - [Example Configuration Files](#example-configuration-files-4)
+    - [MuonHists and MuonHistsAlgo](#muonhists-and-muonhistsalgo)
+  - [Electron Related](#electron-related)
+    - [ElectronCalibrator](#electroncalibrator)
+      - [Example Configuration Files](#example-configuration-files-5)
+    - [[[ElectronSelector][Electron]] EfficiencyCorrector](#electronselectorelectron-efficiencycorrector)
+    - [ElectronSelector](#electronselector)
+      - [Example Configuration Files](#example-configuration-files-6)
+    - [ElectronHists and ElectronHistsAlgo](#electronhists-and-electronhistsalgo)
+  - [HelperFunctions](#helperfunctions)
+  - [HelperClasses](#helperclasses)
+  - [NTuple Creation](#ntuple-creation)
+- [Working Demonstrations](#working-demonstrations)
+  - [MultiAlgoExample](#multialgoexample)
+  - [Scaffolding Code](#scaffolding-code)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Welcome to the xAODAnaHelpers wiki! This is an xAOD Analysis framework built for Run 2 of ATLAS. Our original twiki is here: https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/XAODAnaHelpers
 
 # Introduction

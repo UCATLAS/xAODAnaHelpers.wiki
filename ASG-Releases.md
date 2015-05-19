@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [ASG Release for trunk development](#asg-release-for-trunk-development)
+- [Current tags](#current-tags)
+- [SVN Patches for buggy packages](#svn-patches-for-buggy-packages)
+  - [Python Helper](#python-helper)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # ASG Release for trunk development
 
 Please refer to the following [webpage](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/AnalysisBase) to know the current status of ASG Base releases.

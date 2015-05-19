@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Decorations](#decorations)
+- [TString versus std::string](#tstring-versus-stdstring)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Below is an incomplete list of optimizations one should take care to use in the code.
 
 # Decorations
