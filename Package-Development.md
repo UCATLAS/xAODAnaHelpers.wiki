@@ -102,3 +102,19 @@ to delete your local copy of the branch after bringing your local copy up to dat
 # Changing Author Info
 
 See https://help.github.com/articles/changing-author-info/ for more information.
+
+# Renaming lots of tags
+
+```bash
+git tag -l "xAODAnaHelpers*" |
+cut -d "-" -f 2-4 |
+while read ref
+do
+  git tag "$ref" "xAODAnaHelpers-$ref"
+  git tag -d "xAODAnaHelpers-$ref"
+  git push origin ":refs/tags/xAODAnaHelpers-$ref"
+  git push --tags
+done
+```
+
+# Tagging and releasing on svn
