@@ -2,7 +2,8 @@
 
 Please refer to the following [webpage](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/AnalysisBase) to know the current status of ASG Base releases.
 
-   * xAODAnaHelpers/trunk : for new developments, use *Base,2.1.31* (Firstly, remember to check if patches/package tags are needed! See below)
+[github master](https://github.com/UCATLAS/xAODAnaHelpers) for new developments, use **Base,2.1.32+** and **Base,2.3.12+**
+
 # Current tags
 
 tag | short description | releases
