@@ -7,7 +7,7 @@ The xAOD EDM is sophisticated enough that to do an analysis one only needs modul
 ```
 setupATLAS
 rcSetup Base,X.Y.Z
-rc checkout_pkg atlasinst/Institutes/UChicago/xAODAnaHelpers/trunk xAODAnaHelpers
+git clone https://github.com/UCATLAS/xAODAnaHelpers
 ```
 
 or for a specific tag
