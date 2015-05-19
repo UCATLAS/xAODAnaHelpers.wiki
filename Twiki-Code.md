@@ -23,18 +23,19 @@ Please refer to the following [[AnalysisBase][webpage]] to know the current stat
 # Current tags
 
 Analysis-specific tags ;
-   * :black_circle:% [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date][xAODAnaHelpers-00-02-02]] (tag for DC14 ttH to multileptons analyis. Base,2.1.31)
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date][xAODAnaHelpers-00-02-00]]
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date][xAODAnaHelpers-00-02-00]]
-   * :black_circle:% [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-02?order=date][xAODAnaHelpers-00-01-02]] (tag for mc15 dijet analysis)
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-01?order=date][xAODAnaHelpers-00-01-01]] (tag for dijet analysis)
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-00?order=date][xAODAnaHelpers-00-01-00]]
+   * :black_circle: [xAODAnaHelpers-00-02-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date) (tag for DC14 ttH to multileptons analyis. Base,2.1.31)
+   * [xAODAnaHelpers-00-02-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date)
+   * [xAODAnaHelpers-00-02-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date)
+   * :black_circle: [xAODAnaHelpers-00-01-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-02?order=date) (tag for mc15 dijet analysis)
+   * [xAODAnaHelpers-00-01-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-01?order=date) (tag for dijet analysis)
+   * [xAODAnaHelpers-00-01-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-00?order=date)
 General tags ;
-   * :black_circle:% [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-04?order=date][xAODAnaHelpers-00-00-04]] (Base,2.1.29; Base,2.1.30)
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-03?order=date][xAODAnaHelpers-00-00-03]] (Base,2.1.29; Base,2.1.30)
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-02?order=date][xAODAnaHelpers-00-00-02]] (Base,2.1.27)
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-01?order=date][xAODAnaHelpers-00-00-01]] (Base,2.0.23)
-   * [[https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-00?order=date][xAODAnaHelpers-00-00-00]] <p> </p>
+   * :black_circle: [xAODAnaHelpers-00-00-04](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-04?order=date) (Base,2.1.29; Base,2.1.30)
+   * [xAODAnaHelpers-00-00-03](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-03?order=date) (Base,2.1.29; Base,2.1.30)
+   * [xAODAnaHelpers-00-00-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-02?order=date) (Base,2.1.27)
+   * [xAODAnaHelpers-00-00-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-01?order=date) (Base,2.0.23)
+   * [xAODAnaHelpers-00-00-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-00?order=date) <p> </p>
+
 # SVN Patches for buggy packages
 
 Sometimes it can happen to spot bugs in the ASG tools in a given release.
