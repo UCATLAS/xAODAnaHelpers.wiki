@@ -180,7 +180,7 @@ The following parameters control the JetCalibrationTool ( see [[ApplyJetCalibrat
    * ConfigFileFullSim: Full Sim MC calibration file ( default : "JES_Full2012dataset_May2014.config" )
    * ConfigFileAFII: AFII MC calibration file ( default : "JES_Full2012dataset_AFII_January2014.config" )
 
-The following parameters control the JetCleaningTool ( see [[https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/JetMissingEtID/JetSelectorTools/trunk/README.rst][here]] )
+The following parameters control the [JetCleaningTool](https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/JetMissingEtID/JetSelectorTools/trunk/README.rst)
    * JetCalibCutLevel: cut level ( default : "MediumBad" )
 
 #### Example Configuration Files
