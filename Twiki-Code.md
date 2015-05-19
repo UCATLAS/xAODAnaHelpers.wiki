@@ -9,6 +9,7 @@ rc checkout_pkg atlasinst/Institutes/UChicago/xAODAnaHelpers/trunk xAODAnaHelper
 ```
 
 or for a specific tag
+
 ```
 rc checkout_pkg atlasinst/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-XX-YY-ZZ xAODAnaHelpers
 ```
@@ -42,17 +43,11 @@ Sometimes it can happen to spot bugs in the ASG tools in a given release.
 
 In case you find any (and you made sure they are actually bugs of the tools and not of your code!), please contact the xAODAnaHelpers developers via the mailing list.
 
-If the bugs are easily fixable (i.e., change of few lines of code), then the recommended strategy to work around them (until they get fixed and made available in a following release) is to apply svn patches to locally checked out packages. The .diff files will be placed in:
+If the bugs are easily fixable (i.e., change of few lines of code), then the recommended strategy to work around them (until they get fixed and made available in a following release) is to apply svn patches to locally checked out packages. The .diff files will be placed in `xAODAnaHelpers/data/`.
 
-```xAODAnaHelpers/data/```
+NOTE to the package developers: the naming convenition for the .diff files is `PACKAGE_NAME_Base.X.Y.Z.diff`. 
 
-NOTE to the package developers: the naming convenition for the .diff files is :
-
-```PACKAGE_NAME_Base.X.Y.Z.diff ```
-
-In some other cases, the CP tools people might release a new, fixed tag of their package, which however won't be included in the release until an updated one is deployed.
-
-So you'd need to now which packages to manually checkout.
+In some other cases, the CP tools people might release a new, fixed tag of their package, which however won't be included in the release until an updated one is deployed. So you'd need to now which packages to manually checkout.
 
 We made a python script to automatically checkout the needed packages and apply the patches (if there are any):
 
