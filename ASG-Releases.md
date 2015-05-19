@@ -50,7 +50,7 @@ rc compile
 
 If you do not need to switch to another release, there's no need to repeat the procedure after the first time. 
 
-At the moment (19/04/2015) the python script is available only for the trunk. For the currently available tags, you need to manually checkout:
+19/04/2015 -- At the moment the python script is available only for the trunk. For the currently available tags, you need to manually checkout:
 
 ```
 rc checkout_pkg atlasoff/Reconstruction/egamma/egammaMVACalib/tags/egammaMVACalib-01-00-43
