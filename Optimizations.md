@@ -1,8 +1,6 @@
-# Optimizations
-
 Below is an incomplete list of optimizations one should take care to use in the code.
 
-## Decorations
+# Decorations
 
 As a follow-up on the discussions in yesterday's meeting, xAOD decorations can be assigned and read more efficiently defining an decorators/accessors, since auxdata requires a string-comparison search for the correct branch on every call, whereas the static accessor finds this once and then no longer has the overhead.
 
@@ -36,7 +34,7 @@ in:
 
 Note that the difference between accessors and decorators is that accessors are for auxdata branches in general but will not let you modify a const object, whereas Decorators permit adding information to const collections.
 
-## TString versus std::string
+# TString versus std::string
 
 I've noticed that TString slows us down a little bit, so try to use std::string where possible. Code changes and equivalencies look like
 
