@@ -14,9 +14,9 @@ Welcome to the xAODAnaHelpers wiki! This is an xAOD Analysis framework built for
 # Managing Plots
 
 There are three generic levels to include when building up an analysis that involves plotting:
-   * <literal>HistogramManager</literal>
-   * <literal>JetHists, ElectronHists, MuonHists, etc...</literal>
-   * <literal>JetHistsAlgo, ElectronHistsAlgo, MuonHistsAlgo, etc...</literal>
+   * HistogramManager
+   * JetHists, ElectronHists, MuonHists, etc...
+   * JetHistsAlgo, ElectronHistsAlgo, MuonHistsAlgo, etc...
 
 In order: _HistogramManager_ should rarely be changed. This manages the histograms for you in *EventLoop* algorithms by initializing histograms and adding it to the worker. _JetHists_, etc are plotting classes to pre-define the set of plots you want to use for a given set of objects -- as well as how to plot them. Finally, <u>JetHistsAlgo</u>, etc... are *EventLoop* algorithms that you would include in your jobs and run to actually apply those plots.
 
