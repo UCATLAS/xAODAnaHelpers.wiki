@@ -118,3 +118,5 @@ done
 ```
 
 # Tagging and releasing on svn
+
+Only a few people should be doing this. Encourage folks to checkout tags using git. Here are my general steps:
