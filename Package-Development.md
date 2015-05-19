@@ -8,6 +8,8 @@
     - [New User](#new-user)
     - [Trusted Dev User](#trusted-dev-user)
 - [Changing Author Info](#changing-author-info)
+- [Renaming lots of tags](#renaming-lots-of-tags)
+- [Tagging and releasing on svn](#tagging-and-releasing-on-svn)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
