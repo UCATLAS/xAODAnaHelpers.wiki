@@ -6,18 +6,19 @@ Please refer to the following [webpage](https://twiki.cern.ch/twiki/bin/view/Atl
 # Current tags
 
 Analysis-specific tags ;
-   * [xAODAnaHelpers-00-02-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date) (tag for DC14 ttH to multileptons analyis. Base,2.1.31)
-   * [xAODAnaHelpers-00-02-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date)
-   * [xAODAnaHelpers-00-02-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date)
-   * [xAODAnaHelpers-00-01-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-02?order=date) (tag for mc15 dijet analysis)
-   * [xAODAnaHelpers-00-01-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-01?order=date) (tag for dijet analysis)
-   * [xAODAnaHelpers-00-01-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-00?order=date)
-General tags ;
-   * [xAODAnaHelpers-00-00-04](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-04?order=date) (Base,2.1.29; Base,2.1.30)
-   * [xAODAnaHelpers-00-00-03](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-03?order=date) (Base,2.1.29; Base,2.1.30)
-   * [xAODAnaHelpers-00-00-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-02?order=date) (Base,2.1.27)
-   * [xAODAnaHelpers-00-00-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-01?order=date) (Base,2.0.23)
-   * [xAODAnaHelpers-00-00-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-00?order=date)
+
+tag | short description | releases
+----|-------------------|---------
+[xAODAnaHelpers-00-02-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date) | DC14 ttH to multileptons analyis | Base,2.1.31
+[xAODAnaHelpers-00-02-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date) | |
+[xAODAnaHelpers-00-01-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-02?order=date) | mc15 dijet analysis |
+[xAODAnaHelpers-00-01-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-01?order=date) | dijet analysis |
+[xAODAnaHelpers-00-01-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-00?order=date)
+[xAODAnaHelpers-00-00-04](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-04?order=date) | | Base,2.1.29; Base,2.1.30
+[xAODAnaHelpers-00-00-03](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-03?order=date) | | Base,2.1.29; Base,2.1.30
+[xAODAnaHelpers-00-00-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-02?order=date) | | Base,2.1.27
+[xAODAnaHelpers-00-00-01](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-01?order=date) | | Base,2.0.23
+[xAODAnaHelpers-00-00-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-00-00?order=date) | |
 
 # SVN Patches for buggy packages
 
