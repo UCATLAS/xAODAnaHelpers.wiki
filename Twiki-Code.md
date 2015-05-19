@@ -49,9 +49,13 @@ NOTE to the package developers: the naming convenition for the .diff files is `P
 
 In some other cases, the CP tools people might release a new, fixed tag of their package, which however won't be included in the release until an updated one is deployed. So you'd need to now which packages to manually checkout.
 
+## Python Helper
+
 We made a python script to automatically checkout the needed packages and apply the patches (if there are any):
 
-```xAODAnaHelpers/scripts/checkoutASGtags.py```
+```
+xAODAnaHelpers/scripts/checkoutASGtags.py
+```
 
 It must be executed *right after setting up the ASG release (remember to do rc find_packages afterwards!)*.
 
