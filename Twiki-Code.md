@@ -18,7 +18,7 @@ An analysis is done in steps with a `EL::Algorithm` running for each. For exampl
 
 # ASG Release for trunk development
 
-Please refer to the following [[AnalysisBase][webpage]] to know the current status of ASG Base releases.
+Please refer to the following [webpage](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/AnalysisBase) to know the current status of ASG Base releases.
 
    * xAODAnaHelpers/trunk : for new developments, use *Base,2.1.31* (Firstly, remember to check if patches/package tags are needed! See below)
 # Current tags
