@@ -35,9 +35,6 @@
 | :black_circle: | Pileup Reweighting | | |
 | :red_circle: | Trigger Decision and Trigger Object-Matching | no trigger stuff in DC14 | Marco |
 | :red_circle: | Trigger efficiency SFs (and syst) | | Marco |
-| :red_circle: | Add EventInfoContainerName configuration | CxAODs have them named "EventInfo__Nominal" | Giordon |
-| :red_circle: | Remove initializeUser and executeUser from histogram stuff | Shouldn't be there | Giordon |
-| :red_circle: | Update all histogram classes to use StatusCode | EL::StatusCode does not have an isSuccess() method and would be helpful to wrap this in RETURN_CHECK | Giordon |
 
 If you are interested in lending a hand - please let us know!
 
