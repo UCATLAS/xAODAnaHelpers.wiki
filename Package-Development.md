@@ -21,22 +21,13 @@
 |----------|--------|---------------|------------|
 | :red_circle: | Tau Related Helpers | If necessary | |
 | :red_circle: | MET | if necessary | |
-| :black_circle: | Overlap removal | wrapper of AssociationUtils ASG O.R. tool | Marco |
-| :large_blue_circle: | Track Related Helpers | | John Alison |
 | :red_circle: | HelpTreeBase::HelpTreeBase | Use xAOD::TEvent* event | |
 | :red_circle: | HelpTreeBase::FillElectrons | Fill it in | |
 | :red_circle: | HelpTreeBase::FillFatJets | Fill it in | |
-| :black_circle: | Helpers for Muon Efficiency SF tool | | Marco |
-| :red_circle: | Muon associated systematics | | Marco |
 | :black_circle: | JetCalibrator | | Marco |
 | :black_circle: | MuonSelector | | Marco |
 | :black_circle: | ElectronSelector | | Marco |
-| :large_blue_circle: | HelperFunctions | | Marco, Giordon |
 | :black_circle: | Pileup Reweighting | | |
-| :red_circle: | Trigger Decision and Trigger Object-Matching | no trigger stuff in DC14 | Marco |
-| :red_circle: | Trigger efficiency SFs (and syst) | | Marco |
-
-If you are interested in lending a hand - please let us know!
 
 ## Development Workflow
 
