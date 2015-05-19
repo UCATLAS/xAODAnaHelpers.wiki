@@ -5,8 +5,6 @@ Please refer to the following [webpage](https://twiki.cern.ch/twiki/bin/view/Atl
    * xAODAnaHelpers/trunk : for new developments, use *Base,2.1.31* (Firstly, remember to check if patches/package tags are needed! See below)
 # Current tags
 
-Analysis-specific tags ;
-
 tag | short description | releases
 ----|-------------------|---------
 [00-02-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date) | DC14 ttH to multileptons analyis | Base,2.1.31
