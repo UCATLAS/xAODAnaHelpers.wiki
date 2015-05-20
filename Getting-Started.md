@@ -48,3 +48,23 @@ This will download the full tag from svn for you.
 rc checkout_pkg atlasinst/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-XX-YY-ZZ
 ```
 This uses the svn call, but it is a little less verbose :smile: 
+
+## Updating changes
+
+If you're on branch `myBranch` and you have commits that you want to push to the remote `origin` - the first thing you should do is always update so you're current:
+
+```
+git fetch
+git rebase origin/master
+```
+
+or
+
+```
+git fetch origin
+git rebase origin/master myBranch
+```
+
+Notes:
+* `git fetch` will fetch from `origin` (see `git remote -v` for what that's defined as) by default, but you can explicitly provide a different remote repository
+* `git rebase origin/master` will rebase the current branch you are on. You can specify another branch if you want.
