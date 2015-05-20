@@ -7,7 +7,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-This page provides a list of all the tools used in the framework and where to find documentation for that particular tool (eg: their twiki page)
+This page provides a list of all the tools used in the framework and where to find documentation for that particular tool (eg: their twiki page). See [this twiki](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/PhysicsAnalysisWorkBookRel19#Documentation_for_specific_xAOD) for more general details.
 
 # Electrons and Photons
 
