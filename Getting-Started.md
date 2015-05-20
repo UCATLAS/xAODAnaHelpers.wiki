@@ -54,6 +54,12 @@ This uses the svn call, but it is a little less verbose :smile:
 If you're on branch `myBranch` and you have commits that you want to push to the remote `origin` - the first thing you should do is always update so you're current:
 
 ```
+git pull --rebase
+```
+
+will do it all. If you want more control, use
+
+```
 git fetch
 git rebase origin/master
 ```
