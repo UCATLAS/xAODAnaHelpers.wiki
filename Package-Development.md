@@ -3,7 +3,6 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Package Development](#package-development)
-  - [Outstanding Items](#outstanding-items)
   - [Development Workflow](#development-workflow)
     - [New User](#new-user)
     - [Trusted Dev User](#trusted-dev-user)
@@ -14,20 +13,6 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Package Development
-
-## Outstanding Items
-
-| *Status* | *Name* | *Description* | *Assignee* |
-|----------|--------|---------------|------------|
-| :red_circle: | Tau Related Helpers | If necessary | |
-| :red_circle: | MET | if necessary | |
-| :red_circle: | HelpTreeBase::HelpTreeBase | Use xAOD::TEvent* event | |
-| :red_circle: | HelpTreeBase::FillElectrons | Fill it in | |
-| :red_circle: | HelpTreeBase::FillFatJets | Fill it in | |
-| :black_circle: | JetCalibrator | | Marco |
-| :black_circle: | MuonSelector | | Marco |
-| :black_circle: | ElectronSelector | | Marco |
-| :black_circle: | Pileup Reweighting | | |
 
 ## Development Workflow
 
