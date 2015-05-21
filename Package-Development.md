@@ -77,7 +77,13 @@ and then make your commits... then maybe rebase all commits into a few good ones
 git rebase -i HEAD~N
 ```
 
-and then submit a pull request. When it's been merged, you can run
+and push your commits to the remote (setting upstream)
+
+```
+git push -u origin newFeature
+```
+
+and then submit a pull request by going to [xAODAnaHelpers](https://github.com/UCATLAS/xAODAnaHelpers), finding your branch, and making a pull request (usually shiny green buttons). When it's been merged, you can run
 
 ```
 git fetch upstream
