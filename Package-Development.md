@@ -46,7 +46,7 @@ to make sure your code is up to date with the forked repository. You will want t
 git rebase -i HEAD~N
 ```
 
-where `N` is the number of commits to rebase. Then you just follow the instructions. Take care not to rebase through commits that are already on master of the upstream repo. Then submit a pull-request!
+where `N` is the number of commits to rebase. Then you just follow the instructions. Take care not to rebase through commits that are already on master of the upstream repo. Then submit a pull-request! See https://help.github.com/articles/creating-a-pull-request/ for information on this.
 
 After the pull-request has been merged, you can bring yourself up to date with
 
