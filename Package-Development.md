@@ -20,6 +20,8 @@ Changes should be tested properly ( "it compiles" is not sufficient ). We use th
 
 ### New User
 
+This is for users who do not have write access to `UCATLAS/xAODAnaHelpers` to make branches. Instead, they fork and write their changes to their own repository and submit pull-requests.
+
 Fork the repository. Clone it. Set the upstream.
 
 ```
