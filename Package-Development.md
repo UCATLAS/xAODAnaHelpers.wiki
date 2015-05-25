@@ -26,6 +26,8 @@ Changes should be tested properly ( "it compiles" is not sufficient ). We use th
 
 This is for users who do not have write access to `UCATLAS/xAODAnaHelpers` to make branches. Instead, they fork and write their changes to their own repository and submit pull-requests.
 
+    * For *very* new users, you may want to setup SSH key access to your personal repository. To do this, follow the instructions at [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
+
 So you go here: https://github.com/UCATLAS/xAODAnaHelpers/ and just click the 'Fork' at top right. This forks a copy into your account (`yourAccount/xAODAnaHelpers`). Next, clone it. Set the upstream.
 
 ```
