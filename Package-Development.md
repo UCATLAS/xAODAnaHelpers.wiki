@@ -13,6 +13,7 @@ Always create a new branch for changes, rebase your branch with master `git pull
 - [Changing Author Info](#changing-author-info)
 - [Renaming lots of tags](#renaming-lots-of-tags)
 - [Tagging and releasing on svn](#tagging-and-releasing-on-svn)
+- [Skimming new test files](#skimming-new-test-files)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -135,4 +136,59 @@ cd xAODAnaHelpers
 svn copy . svn+ssh://gstark@svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-XX-YY-ZZ
 ```
 
-and I should be good to do.
+and I should be good to go.
+
+# Skimming new test files
+
+In order to skim some new test files, I use athena
+
+```
+asetup 20.1.4.7,here
+```
+
+with the following python file executed via `athena.py skimming.py` on an `input.root` file
+
+```python
+from AthenaCommon.AppMgr import ServiceMgr as svcMgr
+import AthenaPoolCnvSvc.ReadAthenaPool
+
+svcMgr.EventSelector.InputCollections = ['input.root']
+
+from GaudiSequencer.PyComps import PyEvtFilter
+filterseq = CfgMgr.AthSequencer("AthFilterSeq")
+#filterseq += PyEvtFilter("MyFilter",evt_list=[18559067]) #will execute main sequence only for these eventnumbers
+
+# Create a POOL output file with the StoreGate contents:
+from OutputStreamAthenaPool.MultipleStreamManager import MSMgr
+xaodStream = MSMgr.NewPoolRootStream( "StreamXAOD", "xAOD.root" )
+
+DetDescrVersion = 'ATLAS-R2-2015-03-01-00'
+include("RecExCond/AllDet_detDescr.py")
+
+# Set up its contents:
+#xaodStream.AcceptAlgs(["MyFilter"])
+xaodStream.GetEventStream().TakeItemsFromInput = True
+#needed to have xAOD readable outside athena (but I thought this is not needed any more?)
+#theApp.CreateSvc += [ "xAODMaker::EventFormatSvc" ]
+xaodStream.AddMetaDataItem(["EventBookkeeperCollection#*"])
+#xaodStream.AddMetaDataItem(["xAOD::EventFormat#EventFormat"])
+
+theApp.EvtMax=5
+```
+
+which will skim 5 events. I've found that sometimes it will not work because of the wrong geometry information specified, eg:
+
+```
+GeoModelSvc         ERROR *** *** Geometry configured through jobOptions does not match TagInfo tags! *** ***
+GeoModelSvc          INFO ** Job Option configuration:
+GeoModelSvc          INFO * ATLAS tag: ATLAS-R2-2015-01-01-00
+...
+GeoModelSvc          INFO ** TAG INFO configuration:
+GeoModelSvc          INFO * ATLAS tag: ATLAS-R2-2015-03-01-00
+```
+
+and I just have to change the line in the above python file
+
+```
+DetDescrVersion = 'ATLAS-R2-2015-03-01-00'
+``` to match the correct geometry. Ask [Giordon Stark](https://github.com/kratsg) for more information if you're stuck.
