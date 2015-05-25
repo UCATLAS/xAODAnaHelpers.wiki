@@ -1,3 +1,7 @@
+# NEVER PUSH TO MASTER
+
+Always create a new branch for changes, rebase your branch with master `git pull --rebase origin master` and use the branch for creating a pull-request to merge with master. This keeps master mergeable for everyone for all development
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
