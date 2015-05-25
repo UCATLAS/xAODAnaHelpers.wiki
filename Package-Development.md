@@ -29,6 +29,7 @@ This is for users who do not have write access to `UCATLAS/xAODAnaHelpers` to ma
 Fork the repository. Clone it. Set the upstream.
 
 ```
+git clone git@github.com:yourAccount/xAODAnaHelpers
 git remote add upstream git@github.com:UCATLAS/xAODAnaHelpers
 ```
 
