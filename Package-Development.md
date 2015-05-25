@@ -33,6 +33,7 @@ So you go here: https://github.com/UCATLAS/xAODAnaHelpers/ and just click the 'F
 
 ```
 git clone git@github.com:yourAccount/xAODAnaHelpers
+cd xAODAnaHelpers
 git remote add upstream git@github.com:UCATLAS/xAODAnaHelpers
 ```
 
