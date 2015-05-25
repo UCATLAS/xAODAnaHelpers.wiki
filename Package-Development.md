@@ -26,7 +26,7 @@ Changes should be tested properly ( "it compiles" is not sufficient ). We use th
 
 This is for users who do not have write access to `UCATLAS/xAODAnaHelpers` to make branches. Instead, they fork and write their changes to their own repository and submit pull-requests.
 
-Fork the repository. Clone it. Set the upstream.
+So you go here: https://github.com/UCATLAS/xAODAnaHelpers/ and just click the 'Fork' at top right. This forks a copy into your account (`yourAccount/xAODAnaHelpers`). Next, clone it. Set the upstream.
 
 ```
 git clone git@github.com:yourAccount/xAODAnaHelpers
