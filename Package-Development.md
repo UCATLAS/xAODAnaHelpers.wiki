@@ -75,7 +75,7 @@ git rebase -i HEAD~N
 and then rebase with master to make sure your branch is as up-to-date as possible when making the pull-request
 
 ```
-git pull --rebase origin/master
+git pull --rebase origin master
 ```
 
 and push your commits to the remote (setting upstream)
