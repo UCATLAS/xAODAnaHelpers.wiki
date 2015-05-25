@@ -192,4 +192,5 @@ and I just have to change the line in the above python file
 
 ```
 DetDescrVersion = 'ATLAS-R2-2015-03-01-00'
-``` to match the correct geometry. Ask [Giordon Stark](https://github.com/kratsg) for more information if you're stuck.
+```
+to match the correct geometry. Ask [Giordon Stark](https://github.com/kratsg) for more information if you're stuck.
