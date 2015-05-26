@@ -89,7 +89,7 @@ and then submit a pull request by going to [xAODAnaHelpers](https://github.com/U
 
 ```
 git fetch origin
-git rebase origin/master
+git rebase origin/master master
 git branch -d newFeature
 ```
 
