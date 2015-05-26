@@ -14,6 +14,7 @@ Always create a new branch for changes, rebase your branch with master `git pull
 - [Renaming lots of tags](#renaming-lots-of-tags)
 - [Tagging and releasing on svn](#tagging-and-releasing-on-svn)
 - [Skimming new test files](#skimming-new-test-files)
+  - [Files with trigger data](#files-with-trigger-data)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -194,3 +195,19 @@ and I just have to change the line in the above python file
 DetDescrVersion = 'ATLAS-R2-2015-03-01-00'
 ```
 to match the correct geometry. Ask [Giordon Stark](https://github.com/kratsg) for more information if you're stuck.
+
+## Files with trigger data
+
+On tier3, we have MC:
+
+```
+/atlas/uct3/data/users/fizisist/xAOD/mc15_13TeV.361023.Pythia8EvtGen_A14NNPDF23LO_jetjet_JZ3W.merge.AOD.e3668_s2576_s2132_r6630_r6264/AOD.05403652._000001.pool.root.1
+```
+
+13 TeV data:
+
+```
+/atlas/uct3/data/users/fizisist/xAOD/data15_comm.00265573.physics_L1Calo.merge.AOD.x331_m1423/data15_comm.00265573.physics_L1Calo.merge.AOD.x331_m1423._lb0179-lb0183._0001.1
+```
+
+which are useful for testing using `test_multiAlgo submitDir /atlas/uct3/data/users/fizisist/xAOD <sample> <root file>`
