@@ -89,8 +89,8 @@ git push -u origin newFeature
 and then submit a pull request by going to [xAODAnaHelpers](https://github.com/UCATLAS/xAODAnaHelpers), finding your branch, and making a pull request (usually shiny green buttons). When it's been merged, you can run
 
 ```
-git fetch origin
-git rebase origin/master master
+git checkout master
+git pull --rebase
 git remote prune origin
 ```
 
