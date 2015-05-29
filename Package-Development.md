@@ -90,7 +90,7 @@ and then submit a pull request by going to [xAODAnaHelpers](https://github.com/U
 
 ```
 git checkout master
-git pull --rebase
+git pull --rebase origin master
 git remote prune origin
 ```
 
