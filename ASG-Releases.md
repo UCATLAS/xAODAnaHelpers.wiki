@@ -19,7 +19,7 @@ Please refer to the following [webpage](https://twiki.cern.ch/twiki/bin/view/Atl
 
 tag | short description | releases
 ----|-------------------|---------
-[00-03-00]() | :exclamation: Run 2 base release | 2.3.12, 2.3.13
+[00-03-00]() | :exclamation: Run 2 base release | 2.3.12
 [00-02-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date) | DC14 ttH to multileptons analyis | Base,2.1.31
 [00-02-00](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-02-00?order=date) | |
 [00-01-02](https://svnweb.cern.ch/trac/atlasinst/browser/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-00-01-02?order=date) | mc15 dijet analysis |
