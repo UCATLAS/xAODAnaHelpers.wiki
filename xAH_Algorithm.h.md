@@ -61,7 +61,7 @@ Algorithm* | setSyst | std::string systName, float systVal
 
 ### Notes
 
-- `getConfig` has an `expand` parameter that will return the raw, unexpanded path to the configuration (if `false`) or will expand it based on the system's path (if `expand=true`)
+- `getConfig` has an `expand` parameter that will return the raw, unexpanded path to the configuration (if `expand=false`) or will expand it based on the system's path (if `expand=true`)
 - `setSyst` can be set with just the `systName` and will automatically set the `systVal=0` for you
 
 ## Inheriting
