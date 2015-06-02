@@ -4,6 +4,16 @@
 
 - [[BasicEventSelection.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/BasicEventSelection.h)](#algorithmhhttpsgithubcomucatlasxaodanahelpersblobmasterxaodanahelpersalgorithmh)
   - [Background](#background)
+As the name says - basic event selection.  This should be the first algo in the algo chain.  It can create weighted and unweighted cutflow objects to be picked up downstream by other xAH algos, and your own. The selection applied in data *only* is:
+    - GRL ( can be turned off )
+    - LAr Error
+    - Tile Error
+    - Core Flag
+In both data and simulation the following cuts are applied
+    - the highest sum pT^2 PV has 2 or more tracks
+    - trigger requirements
+The parameters to control the trigger are described below.  If one wants to write out some of the trigger information into a tree using HelpTreeBase, flags must be set here.
+
   - [Member variables](#member-variables)
     - [Public](#public)
     - [Private](#private)
