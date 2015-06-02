@@ -84,10 +84,7 @@ class MyAlgorithm : public xAH::Algorithm
 
 ***
 
-If you were already using an `EL::Algorithm` that needs to be updated, have no fear! Find the line that includes the EventLoop version
+If you were already using an `EL::Algorithm` that needs to be updated, have no fear! Go to the header file for your algorithm
 
-```
-#include "EventLoop/Algorithm.h"
-```
-
-and replace with `xAODAnaHelpers/Algorithm.h`. Then replace `EL::Algorithm` with `xAH::Algorithm` and you're set!
+1. Find `EventLoop/Algorithm.h` and replace with `xAODAnaHelpers/Algorithm.h`.
+1. Find `EL::Algorithm` and replace with `xAH::Algorithm` and you're set!
