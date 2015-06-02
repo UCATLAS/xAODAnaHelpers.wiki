@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [[Algorithm.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/Algorithm.h)](#algorithmhhttpsgithubcomucatlasxaodanahelpersblobmasterxaodanahelpersalgorithmh)
+  - [Background](#background)
+  - [Member variables](#member-variables)
+    - [Public](#public)
+    - [Protected](#protected)
+  - [Member methods](#member-methods)
+    - [Notes](#notes)
+  - [Inheriting](#inheriting)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # [Algorithm.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/Algorithm.h)
 
 The base algorithm class for all `xAODAnaHelpers` algorithms.
