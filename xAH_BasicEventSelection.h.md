@@ -19,6 +19,7 @@
 
 ## Member variables
 
+For all variables below, we specify their type, their name, and the default value. See the [header file](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/BasicEventSelection.h) for their description. If there is a special circumstance or situation involving a particular variable, we will elaborate below the table.
 
 ### Public
 
