@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [[ElectronEfficiencyCorrector.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/ElectronEfficiencyCorrector.h)](#electroneffiiencycorreectorhhttpsgithubcomucatlasxaodanahelpersblobmasterxaodanahelperselectronefficiencycorrectorh)
+- [[ElectronEfficiencyCorrector.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/ElectronEfficiencyCorrector.h)](#electronefficiencycorrectorhhttpsgithubcomucatlasxaodanahelpersblobmasterxaodanahelperselectronefficiencycorrectorh)
   - [Background](#background)
   - [Member variables](#member-variables)
     - [Public](#public)

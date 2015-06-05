@@ -2,11 +2,11 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [[BasicEventSelection.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/BasicEventSelection.h)](#algorithmhhttpsgithubcomucatlasxaodanahelpersblobmasterxaodanahelpersalgorithmh)
+- [[BasicEventSelection.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/BasicEventSelection.h)](#basiceventselectionhhttpsgithubcomucatlasxaodanahelpersblobmasterxaodanahelpersbasiceventselectionh)
   - [Background](#background)
   - [Member variables](#member-variables)
     - [Public](#public)
-    - [Private](#private)
+    - [Protected](#protected)
   - [Member methods](#member-methods)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
