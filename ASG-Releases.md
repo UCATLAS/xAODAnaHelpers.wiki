@@ -13,7 +13,7 @@
 
 Please refer to the following [webpage](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/AnalysisBase) to know the current status of ASG Base releases.
 
-[master](https://github.com/UCATLAS/xAODAnaHelpers) for new developments, use **Base,2.1.32+** and **Base,2.3.12+**
+[master](https://github.com/UCATLAS/xAODAnaHelpers) for new developments, use **Base,2.3.13+**
 
 # Current tags
 
