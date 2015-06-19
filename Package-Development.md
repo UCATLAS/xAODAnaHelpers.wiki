@@ -122,6 +122,7 @@ Only a few people should be doing this. Encourage folks to checkout tags using g
 git clone git@github.com:UCATLAS/xAODAnaHelpers xAHGIT
 svn co svn+ssh://svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/trunk xAODAnaHelpers
 mv xAHGIT/.git xAODAnaHelpers/.git
+rm -rf xAHGIT
 cd xAODAnaHelpers
 ```
 
