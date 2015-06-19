@@ -119,23 +119,40 @@ done
 Only a few people should be doing this. Encourage folks to checkout tags using git. Here are my general steps:
 
 ```
-git clone git@github.com:UCATLAS/xAODAnaHelpers
+git clone git@github.com:UCATLAS/xAODAnaHelpers xAHGIT
+svn co svn+ssh://svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/trunk xAODAnaHelpers
+mv xAHGIT/.git xAODAnaHelpers/.git
 cd xAODAnaHelpers
-git checkout tags/XX-YY-ZZ
-cd ../
 ```
 
-then I need to force an `svn co` via
+At this point, I need to reset all changes locally (these are due to svn)
 
 ```
-svn co --force svn+ssh://gstark@svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/trunk xAODAnaHelpers
+git reset HEAD --hard
 ```
 
-which will put `E` by each file that already exists. Then all I need to do is copy to a new tag
+and then I can look at the changes with
 
 ```
-cd xAODAnaHelpers
-svn copy . svn+ssh://gstark@svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-XX-YY-ZZ
+git status
+```
+
+If I'm happy with things on the `git` side, I move over to svn side with 
+
+```
+svn status
+```
+
+and make sure any new files to add `svn add newFile` and remove `svn del oldFile` are dealt with. Then I can commit to trunk
+
+```
+svn commit -m "Release a tag for xAH"
+```
+
+then I can copy trunk to my new tag `xx-yy-zz`
+
+```
+svn copy svn+ssh://svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/trunk svn+ssh://svn.cern.ch/reps/atlasinst/Institutes/UChicago/xAODAnaHelpers/tags/xAODAnaHelpers-XX-YY-ZZ
 ```
 
 and I should be good to go.
