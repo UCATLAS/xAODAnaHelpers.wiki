@@ -21,5 +21,6 @@ This page provides a list of all the tools used in the framework and where to fi
 # Jets
 
 * [JetCalibrationTool](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/ApplyJetCalibration2014)
+* [JERSmearingTool](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/JetResolution2015Prerecom)
 * [JetSelectorTools](https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/JetMissingEtID/JetSelectorTools/trunk/README.rst)
 * [JVT](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/JetVertexTaggerTool)
