@@ -14,7 +14,7 @@ Here we list some useful packages that don't depend on xAH, but can be used alon
 
 ## xAODDumper
 
-This RootCore package (developed by G.Stark) contains a useful python script to dump the full content of a generic xAOD file (full breakdown of available containers and attributes, basic plots, size and memory usage). See the dedicated [GitHub webpage](https://github.com/kratsg/xAODDumper) for more info.  
+This RootCore package (developed by G.Stark) contains a useful python script to dump the full content of a generic xAOD file (full breakdown of available containers and attributes, basic plots, size and memory usage). See the dedicated [webpage](http://kratsg.github.io/xAODDumper/) for more info.  
 
 ## goodruns
 
