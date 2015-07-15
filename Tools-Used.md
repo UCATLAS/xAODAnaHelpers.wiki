@@ -11,6 +11,7 @@ This page provides a list of all the tools used in the framework and where to fi
 
 # Event Level
 * [PileupReweightingTool](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/ExtendedPileupReweighting)
+* [TriggerDecisionTool](https://twiki.cern.ch/twiki/bin/view/Atlas/TrigDecisionTool)
 
 # Electrons and Photons
 
