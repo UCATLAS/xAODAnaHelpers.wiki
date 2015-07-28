@@ -64,10 +64,37 @@ Each algorithm will retrieve a container from either TEvent or TStore and if an 
 ## Event Selection
 
 ### BasicEventSelection
+This algorithm performs the very basic event selection.
+This should be the first algo in the algo chain.  It can create weighted and unweighted cutflow objects to be picked up downstream by other xAH algos, and your own. The selection applied in **data** only is: 
+
+ 1. GRL ( can be turned off )
+ 2. LAr Error
+ 3. Tile Error
+ 4. Core Flag
+
+For **MC** only, the pileup reweight can be applied.  This has not been tested too much since we do not have Run II data just yet but will be exercised soon.
+
+In **both** data and simulation the following cuts are applied
+ 1. the highest sum pT^2 PV has 2 or more tracks
+ 2. trigger requirements
+
+The parameters to control the trigger are described in the header documentation:
+https://github.com/UCATLAS/xAODAnaHelpers/wiki/xAH_BasicEventSelection.h
 
 ## Jet Related
 ### JetCalibrator
+A wrapper to a few JetETMiss packages.  By setting the configuration parameters detailed in the header documentation one can:
+
+  1. Calibrate a given jet collection
+  2. Apply systematic variations for JES
+  3. Apply systematic variations for JER
+  4. Decorate the jet with the decision of the Jet Cleaning tool
+
+When considering systematics, a new xAOD::JetColletion is created for each systematic variation.  The names are then saved in a vector for downstream algorithms to use.
+
 ### JetSelector
+Applies cuts on the input jet collection(s).  The jets can be decorated with the decision of the cuts.  A new xAOD::JetCollection can be made from the ones passing the cuts.
+
 ### JetHists and JetHistsAlgo
 
 JetHists is a class of histograms for jet variables. In the constructor one gives a name which is used as the first half of the name of all the histograms in the class and the detail string which determines which plots are made. One can declare a JetHists object in the event selection algorithm and fill the hists with every jet in a collection or pick jets by hand to fill histograms.This is done in the example event selection described below. JetHistsAlgo is a algorithm that holds a JetHists object and fills it with every jet in the user specified container.
