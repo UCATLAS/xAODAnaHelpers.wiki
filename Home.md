@@ -12,6 +12,7 @@
     - [JetCalibrator](#jetcalibrator)
     - [JetSelector](#jetselector)
     - [JetHists and JetHistsAlgo](#jethists-and-jethistsalgo)
+    - [BJetEfficiencyCorrector]
   - [Muon Related](#muon-related)
     - [MuonCalibrator](#muoncalibrator)
     - [MuonEfficiencyCorrector](#muonefficiencycorrector)
@@ -98,6 +99,10 @@ Applies cuts on the input jet collection(s).  The jets can be decorated with the
 ### JetHists and JetHistsAlgo
 
 JetHists is a class of histograms for jet variables. In the constructor one gives a name which is used as the first half of the name of all the histograms in the class and the detail string which determines which plots are made. One can declare a JetHists object in the event selection algorithm and fill the hists with every jet in a collection or pick jets by hand to fill histograms.This is done in the example event selection described below. JetHistsAlgo is a algorithm that holds a JetHists object and fills it with every jet in the user specified container.
+
+### BJetEfficiencyCorrector
+
+This Algo gets the b-jet efficiency scale factors.
 
 ## Muon Related
 
