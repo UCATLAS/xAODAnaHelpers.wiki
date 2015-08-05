@@ -107,7 +107,7 @@ This Algo wraps two flavor tagging tools - one returns the decision on if the je
   2. The B-Tag efficiency scale factor. If the jet fails the cut the inefficiency scale factor is saved.  Decoration name (default) "BTAG_SF_${OP}".  This decoration is not added if the OP has not been calibrated.
 
 
-The available **calibrated** operating points in the [August 2015 CDI file](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/BTagCalib2015#Pre_Recommendation_August_2015) for a _fixed_ b-jet efficiencies:
+The available **calibrated** operating points in the [August 2015 CDI file](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/BTagCalib2015#Pre_Recommendation_August_2015) for _fixed_ b-jet efficiencies:
   * FixedCutBEff_60
   * FixedCutBEff_70
   * FixedCutBEff_77
