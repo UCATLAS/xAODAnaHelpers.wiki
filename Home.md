@@ -12,7 +12,7 @@
     - [JetCalibrator](#jetcalibrator)
     - [JetSelector](#jetselector)
     - [JetHists and JetHistsAlgo](#jethists-and-jethistsalgo)
-    - [BJetEfficiencyCorrector]
+    - [BJetEfficiencyCorrector](#bjetefficiencycorrector)
   - [Muon Related](#muon-related)
     - [MuonCalibrator](#muoncalibrator)
     - [MuonEfficiencyCorrector](#muonefficiencycorrector)
@@ -102,7 +102,37 @@ JetHists is a class of histograms for jet variables. In the constructor one give
 
 ### BJetEfficiencyCorrector
 
-This Algo gets the b-jet efficiency scale factors.
+This Algo wraps two flavor tagging tools - one returns the decision on if the jet is tagged or not for the given operating point (OP) and the other returns the efficiency scale factors needed for MC only.  Like other Algos, "All" gives all the systematic variations.  Two decorations are added to the input jets:
+  1. The B-Tag decision.  Decoration name (default) "BTag_${OP}"
+  2. The B-Tag efficiency scale factor. If the jet fails the cut the inefficiency scale factor is saved.  Decoration name (default) "BTAG_SF_${OP}".  This decoration is not added if the OP has not been calibrated.
+
+  // https://twiki.cern.ch/twiki/bin/view/AtlasProtected/BTagCalib2015#Pre_Recommendation_August_2015
+
+The available **calibrated** operating points for the August 2015 CDI file are:
+  * FixedCutBEff_60
+  * FixedCutBEff_70
+  * FixedCutBEff_77
+  * FixedCutBEff_85
+ 
+and the fixed cut **un-calibrated** operating points are:
+  * FixedCutBEff_30
+  * FixedCutBEff_50
+  * FixedCutBEff_80
+  * FixedCutBEff_90
+
+Finally, the fixed efficiency **un-calibrated** operating points are:
+  * FlatBEff_30
+  * FlatBEff_40
+  * FlatBEff_50
+  * FlatBEff_60
+  * FlatBEff_70
+  * FlatBEff_77
+  * FlatBEff_85
+
+These decorations can be added to a TTree via HelpTreeBase.  The info switch looks for "sfFTagFix" and "sfFTagFlt" for the fixed and flat efficiency OPs respectively.  "sfFTagFix607785" will try to add the decision and efficiency/inefficiency scale factors for the fixed 60, 70, and 85% b-jet efficiency OPs to the tree.  The user must also create and run BJetEfficiencyCorrector for each OP.
+
+Note: To those paying attention.  Currently the two flavor tagging tools use different names for the same operating point.  This is handled internally in xAH until the flavor tagging group harmonizes the two.
+
 
 ## Muon Related
 
