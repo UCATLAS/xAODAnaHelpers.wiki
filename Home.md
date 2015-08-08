@@ -73,13 +73,13 @@ This should be the first algo in the algo chain.  It can create weighted and unw
  3. Tile Error
  4. Core Flag
 
-For **MC** only, the pileup reweight can be applied.  This has not been tested too much since we do not have Run II data just yet but will be exercised soon.
+For **MC** only, the pileup reweight can be applied.
 
 In **both** data and simulation the following cuts are applied
  1. the highest sum pT^2 PV has 2 or more tracks
  2. trigger requirements
 
-The parameters to control the trigger are described in the header documentation:
+The parameters to control the trigger and all cuts in general are described in the header documentation:
 https://github.com/UCATLAS/xAODAnaHelpers/wiki/xAH_BasicEventSelection.h
 
 ## Jet Related
