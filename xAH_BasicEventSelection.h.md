@@ -15,21 +15,23 @@
 
 
 ## Background
-As the name says - basic event selection.  This should be the first algo in the algo chain.  It can create weighted and unweighted cutflow objects to be picked up downstream by other xAH algos, and your own. The selection applied in **data** only is: 
+This algorithm performs the very basic event selection.
+This should be the first algo in the algo chain.  It can create weighted and unweighted cutflow objects to be picked up downstream by other xAH algos, and your own. The selection applied in **data** only is: 
 
  1. GRL ( can be turned off )
  2. LAr Error
  3. Tile Error
  4. Core Flag
 
-For **MC** only, the pileup reweight can be applied.  This has not been tested too much since we do not have Run II data just yet but will be exercised soon.
+For **MC** only, the pileup reweight can be applied.
 
 In **both** data and simulation the following cuts are applied
  1. the highest sum pT^2 PV has 2 or more tracks
  2. trigger requirements
 
-The parameters to control the trigger are described below.  If one wants to write out some of the trigger information into a tree using HelpTreeBase, flags must be set here.
+For derivations the MetaData can be accessed and added to the cutflow for normalization
 
+The parameters to control the trigger are described below.  If one wants to write out some of the trigger information into a tree using HelpTreeBase, flags must be set here.
 
 ## Member variables
 
@@ -39,29 +41,34 @@ For all variables below, we specify their type, their name, and the default valu
 
 These are variables that are meant to be publicly configurable. They are streamable (no `//!` at the end).
 
-Type | Variable | Default | Purpose
------|----------|---------|---------
+Config Option | Type | Variable | Default | Purpose
+--------------|------|----------|---------|---------------
 bool | m_truthLevelOnly | false | protection when running on truth xAOD
+    Debug | bool | m_debug | false | debug
 **GRL** | | |
-    bool | m_applyGRL | true | Apply GRL selection
-    std::string | m_GRLxml | see header | path to xml
-**PU Reweighting** | | |
-    bool | m_doPUreweighting | false | re-weight pile-up profile (mu)
+    ApplyGRL | bool | m_applyGRL | true | Apply GRL selection
+    GRL | std::string | m_GRLxml | GRL file | path to xml
+    GRLExclude | std::string | m_GRLExcludeList | Run numbers to skip GRL
+**[PU Reweighting](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/ExtendedPileupReweighting)** | | |
+    DoPileupReweighting | bool | m_doPUreweighting | false | re-weight pile-up profile (`<mu>`)
+    LumiCalcFiles | std::string | m_lumiCalcFileNames | empty string | comma separated list of files (see TWiki) 
+    PRWFiles | std::string | m_PRWFileNames | empty string | comma separated list of files (see TWiki)
+    PUDefaultChannel | int | m_PU_default_channel | 0 | DefaultChannel  for PU tool (see TWiki)
 **MetaData** | | |
-    bool | m_useMetaData | true | retrieve and save information on DAOD selection 
-    std::string | m_derivationName | name of derivation
+    UseMetaData | bool | m_useMetaData | true | retrieve and save information on DAOD selection | 
+    DerivationName | std::string | m_derivationName | "" | name of derivation
 **Trigger Req** | | |
-    std::string | m_triggerSelection | "" | Regexp expression to chose triggers to consider
-    bool | m_cutOnTrigger | true | skip events in which any trigger matching m_triggerSelection does not fire
+    Trigger | std::string | m_triggerSelection | "" | Regexp expression to chose triggers to consider
+    ApplyTriggerCut | bool | m_applyTriggerCut | false | skip events in which any trigger matching m_triggerSelection does not fire
 **Trigger Info** | | | passed to HelpTreeBase via EventInfo
-    bool | m_storeTrigDecisions | false | save string of fired triggers matching m_triggerSelection 
-    bool | m_storePassAny | false | save if any trigger fired (".*")
-    bool | m_storePassL1 | false | save if any L1 trigger fired ("L1_.*")
-    bool | m_storePassHLT | false | save if any HLT trigger fired ("HLT_.*")
-    bool | m_storeTrigKeys | false | save master, L1, and HLT key
+    StoreTrigDecision | bool | m_storeTrigDecisions | false | save string of fired triggers matching m_triggerSelection 
+    StorePassL1 | bool | m_storePassL1 | false | save if any L1 trigger fired ("L1_.*")
+    StorePassHLT | bool | m_storePassHLT | false | save if any HLT trigger fired ("HLT_.*")
+    StoreTrigKeys | bool | m_storeTrigKeys | false | save master, L1, and HLT key
 **Vertex** | | |
-    std::string | m_vertexContainerName | "PrimaryVertices" | name of container
-    int | m_PVNTrack | 2 | min number of tracks from *the* PV
+    VertexContainer  | std::string | m_vertexContainerName | "PrimaryVertices" | name of container
+    ApplyPrimaryVertexCut | bool | m_applyPrimaryVertexCut | true | apply the cut or not
+    NTrackForPrimaryVertex | int | m_PVNTrack | 2 | min number of tracks from *the* PV (Harmonized Cut)
 
 
 ### Protected
@@ -95,5 +102,10 @@ Type | Variable | Default | Purpose
 
 ## Member methods
 
-Return Type | Function | Args
-------------|----------|------
+No additional methods exists just for this class.
+
+<!-- Return Type | Function | Args -->
+<!-- ------------|----------|------ -->
+
+## Trigger Information into HelpTreeBase
+In order to get the trigger information into the output TTree please see HelpTreeBase documentation.
