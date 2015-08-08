@@ -98,6 +98,9 @@ A wrapper to a few JetETMiss packages.  By setting the configuration parameters 
 
 When considering systematics, a new xAOD::JetColletion is created for each systematic variation.  The names are then saved in a vector for downstream algorithms to use.
 
+The parameters to control the Algo are described in the header documentation:
+https://github.com/UCATLAS/xAODAnaHelpers/wiki/xAH_JetCalibrator.h
+
 ### JetSelector
 Applies cuts on the input jet collection(s).  The jets can be decorated with the decision of the cuts.  A new xAOD::JetCollection can be made from the ones passing the cuts.
 
