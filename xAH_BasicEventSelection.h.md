@@ -43,8 +43,8 @@ These are variables that are meant to be publicly configurable. They are streama
 
 Config Option | Type | Variable | Default | Purpose
 --------------|------|----------|---------|---------------
-bool | m_truthLevelOnly | false | protection when running on truth xAOD
-    Debug | bool | m_debug | false | debug
+TruthLevelOnly | bool | m_truthLevelOnly | false | protection when running on truth xAOD
+Debug | bool | m_debug | false | debug
 **GRL** | | |
     ApplyGRL | bool | m_applyGRL | true | Apply GRL selection
     GRL | std::string | m_GRLxml | GRL file | path to xml
@@ -57,7 +57,7 @@ bool | m_truthLevelOnly | false | protection when running on truth xAOD
 **MetaData** | | |
     UseMetaData | bool | m_useMetaData | true | retrieve and save information on DAOD selection | 
     DerivationName | std::string | m_derivationName | "" | name of derivation
-**Trigger Req** | | |
+**Trigger Requirements ** | | |
     Trigger | std::string | m_triggerSelection | "" | Regexp expression to chose triggers to consider
     ApplyTriggerCut | bool | m_applyTriggerCut | false | skip events in which any trigger matching m_triggerSelection does not fire
 **Trigger Info** | | | passed to HelpTreeBase via EventInfo
