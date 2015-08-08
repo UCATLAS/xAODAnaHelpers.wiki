@@ -43,8 +43,8 @@ These are variables that are meant to be publicly configurable. They are streama
 
 Config Option | Type | Variable | Default | Purpose
 --------------|------|----------|---------|---------------
-TruthLevelOnly | bool | m_truthLevelOnly | false | protection when running on truth xAOD
 Debug | bool | m_debug | false | debug
+TruthLevelOnly | bool | m_truthLevelOnly | false | protection when running on truth xAOD
 **GRL** | | |
     ApplyGRL | bool | m_applyGRL | true | Apply GRL selection
     GRL | std::string | m_GRLxml | GRL file | path to xml
