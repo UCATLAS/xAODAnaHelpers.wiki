@@ -82,6 +82,8 @@ In **both** data and simulation the following cuts are applied
  1. the highest sum pT^2 PV has 2 or more tracks
  2. trigger requirements
 
+For derivations the MetaData can be accessed and added to the cutflow for normalization
+
 The parameters to control the trigger and all cuts in general are described in the header documentation:
 https://github.com/UCATLAS/xAODAnaHelpers/wiki/xAH_BasicEventSelection.h
 
