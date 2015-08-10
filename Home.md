@@ -89,17 +89,47 @@ https://github.com/UCATLAS/xAODAnaHelpers/wiki/xAH_BasicEventSelection.h
 
 ## Jet Related
 ### JetCalibrator
-A wrapper to a few JetETMiss packages.  By setting the configuration parameters detailed in the header documentation one can:
+The JetCalibrator Algorithm handles the calibration, cleaning, and common uncertainties associated with Jets.  It interfaces with many JetETMiss packages.  The output is a shallow copy of the input jet container (i.e. a new xAOD::JetCollection).  A separate shallow copy is made for each systematic variation requested, and the names of the containers are saved in a vector for downstream algorithms to use. The algorithm does not apply any selection to the jets. 
 
-  1. Calibrate a given jet collection
-  2. Apply systematic variations for JES
-  3. Apply systematic variations for JER
-  4. Decorate the jet with the decision of the Jet Cleaning tool
-
-When considering systematics, a new xAOD::JetColletion is created for each systematic variation.  The names are then saved in a vector for downstream algorithms to use.
-
-The parameters to control the Algo are described in the header documentation:
+The parameters to control the Algorithm are described in the header documentation:
 https://github.com/UCATLAS/xAODAnaHelpers/wiki/xAH_JetCalibrator.h
+
+#### Calibration
+Jets are calibrated using JetCalibTools.  The option CalibSequence determines the calibration sequence to be applied.  "Insitu" in automatically added to data samples if it is not provided, and MC jobs will fail if it is included.  Config file options can be provided with CalibConfigData, CalibConfigAFII, and CalibConfigFullSim.  The config variable to use is determined from metadata.
+
+ 1. Sort - Sort the output jets by pT
+ 2. SetAFII - Force AFII configurations (in case metadata isn't working)
+ 3. InputContainer - Jet Collection to use
+ 4. OutputContainer - Output Jet Collection for calibrated jets
+ 5. JetAlgorithm - Input Jet Algorithm
+ 6. OutputAlgo - Output Jet Algorithm
+
+#### JES/JER Uncertainties
+Outputs new containers for each systematic variation.  
+
+For JES:
+Uses JetUncertaintiesTool.  JES is different for AFII, so m_setAFII may be required if metadata isn't working.
+ 1. JESUncertConfig - Configuration file for JES
+ 2. JESUncertMCType - Type of JES Uncertainty to use, MC15 or MC12
+
+For JER:
+Uses JERSmearingTool
+ 1. JERUncertConfig - Configuration file for JER
+ 2. JERFullSys - Run full list of systematics for data and MC.  Not currently recommended by JER Group (10/08/2015).
+ 3. JERApplyNominal - Apply a nominal JER Smearing.  
+
+#### Cleaning
+Cleaning decisions are saved as auxiliary data; No selections are made to the container.  The decision is saved as an auxdecor with names like clean_passLooseBadUgly
+clean_pass
+Settings:
+ 1. JetCleanCutLevel - Cut Level, may be LooseBad or TightBad
+ 2. JetCleanUgly - Clean Ugly Jets (in gap region)
+ 3. SaveAllCleanDecisions - Save all four decisions (LooseBad, LooseBadUgly, TightBad, TightBadUgly)
+ 4. CleanParent - Apply cleaning decision to the jet's parent
+
+#### JVT Recalculation
+If  RedoJVT is set, the JVT is recalculated.
+
 
 ### JetSelector
 Applies cuts on the input jet collection(s).  The jets can be decorated with the decision of the cuts.  A new xAOD::JetCollection can be made from the ones passing the cuts.
