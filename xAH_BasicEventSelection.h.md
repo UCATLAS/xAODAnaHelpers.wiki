@@ -8,6 +8,7 @@
     - [Public](#public)
     - [Protected](#protected)
   - [Member methods](#member-methods)
+  - [Trigger Information into HelpTreeBase](#trigger-information-into-helptreebase)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

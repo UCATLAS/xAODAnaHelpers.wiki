@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+- [Getting Started](#getting-started)
+  - [A simple plotting example](#a-simple-plotting-example)
+    - [What algorithms to run](#what-algorithms-to-run)
+    - [Running the script](#running-the-script)
+- [Configuration Details](#configuration-details)
+  - [Required Arguments](#required-arguments)
+  - [Optional Arguments](#optional-arguments)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 `xAH_run.py` is the xAODAnaHelpers macro written fully in python. The goal is to make it easier for a user to spin up an analysis without (potentially) writing any C++ code at all!
 
 **Written based on [e950a9](https://github.com/UCATLAS/xAODAnaHelpers/tree/e950a91ffc37f939a262d749f6e7419dfd6de627)**.

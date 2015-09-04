@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [[JetCalibrator.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/JetCalibrator.h)](#jetcalibratorhhttpsgithubcomucatlasxaodanahelpersblobmasterxaodanahelpersjetcalibratorh)
+  - [Background](#background)
+  - [Member variables](#member-variables)
+    - [Public](#public)
+    - [Private](#private)
+  - [How to define sample MetaData for Simulation Flavour ( Full Sim vs AFII )](#how-to-define-sample-metadata-for-simulation-flavour--full-sim-vs-afii-)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # [JetCalibrator.h](https://github.com/UCATLAS/xAODAnaHelpers/blob/master/xAODAnaHelpers/JetCalibrator.h)
 
 

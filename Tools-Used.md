@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Event Level](#event-level)
 - [Electrons and Photons](#electrons-and-photons)
 - [Jets](#jets)
 
