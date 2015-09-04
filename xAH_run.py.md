@@ -89,6 +89,14 @@ which will run over two ROOT files locally (`direct`), using the configuration w
 
 As mentioned previous, there are multiple facets to `xAH_run.py`. The below details the configurations that are possible for the script itself, not for the algorithms you use. For details on what can be configured, look up the header files of the algorithms themselves.
 
+For everything listed below, the script contains all this information and is self-documenting. Simply type
+
+```bash
+xAH_run.py -h
+```
+
+to see all the help information.
+
 ### Required Arguments
 
 ```bash
