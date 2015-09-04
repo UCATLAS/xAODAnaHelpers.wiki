@@ -93,7 +93,7 @@ As mentioned previous, there are multiple facets to `xAH_run.py`. The below deta
 
 ```bash
 xAH_run.py --files file ... file --config path/to/file.json [other options] {driver} [driver options]
-
+```
 
 Variable            | Type      | Default           | Description
 :-------------------|:---------:|------------------:|:-------------------------------------------------------------------------------------
