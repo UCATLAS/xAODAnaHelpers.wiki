@@ -1,6 +1,6 @@
 `xAH_run.py` is the xAODAnaHelpers macro written fully in python. The goal is to make it easier for a user to spin up an analysis without (potentially) writing any C++ code at all!
 
-**Written based on [e950a91ffc37f939a262d749f6e7419dfd6de627](https://github.com/UCATLAS/xAODAnaHelpers/tree/e950a91ffc37f939a262d749f6e7419dfd6de627)**.
+**Written based on [e950a9](https://github.com/UCATLAS/xAODAnaHelpers/tree/e950a91ffc37f939a262d749f6e7419dfd6de627)**.
 
 ## Introduction
 
