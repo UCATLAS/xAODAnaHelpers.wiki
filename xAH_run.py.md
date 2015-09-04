@@ -115,7 +115,7 @@ to see all the help information.
 ### Required Arguments
 
 ```bash
-xAH_run.py --files file ... file --config path/to/file.json [other options] {driver} [driver options]
+xAH_run.py --files file ... --config path/to/file.json [options] {driver} [driver options]
 ```
 
 Variable            | Type      | Default           | Description
