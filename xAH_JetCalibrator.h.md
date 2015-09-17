@@ -75,4 +75,10 @@ Debug | bool | m_debug | false | debug
 ### Private
 
 ## How to define sample MetaData for Simulation Flavour ( Full Sim vs AFII )
-Include instructions or point to where they are...
+In your steering macro, set manually the "AFII" metadata to the relevant samples by doing something like:
+
+```
+// access a single sample
+Sample *sample = sh.get ("mc14_13TeV. blahblahblah");
+sample->setMetaString ("SimulationFlavour", "AFII");
+```
