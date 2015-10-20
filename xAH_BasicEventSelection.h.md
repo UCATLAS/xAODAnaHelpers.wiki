@@ -47,7 +47,7 @@ Config Option | Type | Variable | Default | Purpose
 Debug | bool | m_debug | false | debug
 TruthLevelOnly | bool | m_truthLevelOnly | false | protection when running on truth xAOD
 **GRL** | | |
-    ApplyGRL | bool | m_applyGRL | true | Apply GRL selection
+    ApplyGRL | bool | m_applyGRLCut | true | Apply GRL selection
     GRL | std::string | m_GRLxml | GRL file | path to xml
     GRLExclude | std::string | m_GRLExcludeList | Run numbers to skip GRL
 **[PU Reweighting](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/ExtendedPileupReweighting)** | | |
